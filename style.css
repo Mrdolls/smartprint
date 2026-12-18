@@ -1,0 +1,10 @@
+body { margin: 0; background: #1c1c1c; color: #e8e8e8; font: 16px/1.6 "Segoe UI", system-ui, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 40px 22px 60px; }
+h1 { font-size: 2rem; margin: 0 0 8px; color: #fff; }
+h2 { font-size: 1.2rem; margin: 32px 0 8px; color: #fff; }
+a { color: #4aa3ff; }
+ul { padding-left: 22px; }
+li { margin: 4px 0; }
+.intro { font-size: 1.1rem; color: #cfcfcf; }
+.date, .back { color: #9a9a9a; font-size: 0.9rem; }
+.links { margin-top: 36px; padding-top: 16px; border-top: 1px solid #3a3a3a; }
